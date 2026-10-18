@@ -1,306 +1,76 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Chanel Williams – Portfolio</title>
-
-  <style>
-    :root {
-      --bg: #F8F6F3;
-      --surface: #FFFFFF;
-      --text: #1C1C1C;
-      --muted: #6B6560;
-      --pill: #EFEBE6;
-      --shadow: 0 18px 40px rgba(0, 0, 0, 0.10);
-    }
-
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    header {
-      max-width: 1100px;
-      margin: 0 auto;
-      padding: 32px 40px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-
-    .logo {
-      font-size: 13px;
-      font-weight: 500;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--muted);
-    }
-
-    nav {
-      display: flex;
-      gap: 36px;
-    }
-
-    nav a {
-      text-decoration: none;
-      color: var(--text);
-      font-size: 15px;
-      font-weight: 500;
-      transition: opacity 0.2s;
-    }
-
-    nav a:hover {
-      opacity: 0.55;
-    }
-
-    main {
-      max-width: 1100px;
-      margin: 0 auto;
-      padding: 20px 40px 100px;
-    }
-
-    .hero {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 60px;
-      align-items: center;
-      margin-bottom: 90px;
-    }
-
-    .hero-text h1 {
-      font-size: 52px;
-      font-weight: 600;
-      line-height: 1.15;
-      letter-spacing: -0.03em;
-      margin-bottom: 10px;
-    }
-
-    .role {
-      font-size: 17px;
-      color: var(--muted);
-      font-weight: 500;
-      margin-bottom: 22px;
-    }
-
-    .bio {
-      font-size: 16.5px;
-      color: var(--muted);
-      max-width: 400px;
-      margin-bottom: 36px;
-      line-height: 1.65;
-    }
-
-    .btn {
-      display: inline-block;
-      background: var(--text);
-      color: white;
-      text-decoration: none;
-      padding: 14px 28px;
-      border-radius: 100px;
-      font-size: 15px;
-      font-weight: 500;
-      transition: transform 0.2s, opacity 0.2s;
-    }
-
-    .btn:hover {
-      opacity: 0.85;
-      transform: translateY(-1px);
-    }
-
-    .hero-images {
-      position: relative;
-      height: 440px;
-    }
-
-    .hero-images img {
-      position: absolute;
-      border-radius: 18px;
-      object-fit: cover;
-      box-shadow: var(--shadow);
-    }
-
-    .img-main {
-      width: 290px;
-      height: 360px;
-      top: 0;
-      left: 30px;
-      z-index: 1;
-    }
-
-    .img-secondary {
-      width: 210px;
-      height: 260px;
-      bottom: 10px;
-      right: 20px;
-      z-index: 2;
-    }
-
-    .skills h3 {
-      font-size: 13px;
-      font-weight: 500;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      color: var(--muted);
-      margin-bottom: 18px;
-    }
-
-    .skill-tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-
-    .skill-tags span {
-      background: var(--pill);
-      color: var(--text);
-      padding: 9px 18px;
-      border-radius: 100px;
-      font-size: 14px;
-      font-weight: 500;
-    }
-
-    @media (max-width: 900px) {
-      .hero {
-        grid-template-columns: 1fr;
-        gap: 50px;
-      }
-
-      .hero-images {
-        height: 380px;
-        max-width: 420px;
-        width: 100%;
-        margin: 0 auto;
-      }
-
-      .hero-text h1 {
-        font-size: 42px;
-      }
-
-      header,
-      main {
-        padding-left: 24px;
-        padding-right: 24px;
-      }
-    }
-
-    @media (max-width: 600px) {
-      .hero-text h1 {
-        font-size: 34px;
-      }
-
-      .img-main {
-        width: 230px;
-        height: 290px;
-        left: 10px;
-      }
-
-      .img-secondary {
-        width: 170px;
-        height: 210px;
-        right: 0;
-      }
-
-      nav {
-        gap: 20px;
-      }
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chanel Williams – Portfolio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-  <header>
-    <div class="logo">Chanel Williams</div>
+    <header>
+        <div class="logo">Chanel Williams</div>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
 
-    <nav>
-      <a href="#about">About</a>
-      <a href="#portfolio">Portfolio</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
+    <main>
+        <section class="hero" id="about">
+            <div class="hero-text">
+                <h1>Hi, I'm Chanel.</h1>
+                <p class="role">UX Designer</p>
+                <p class="bio">
+                    I design intuitive, accessible experiences that connect technology with people.
+                </p>
+                <a href="#portfolio" class="btn">View Portfolio</a>
+            </div>
 
-  <main>
-    <section class="hero">
-      <div class="hero-text">
-        <h1>Hi, I’m Chanel.</h1>
-        <p class="role">UX Designer</p>
+            <div class="hero-images">
+                <img class="img-main" src="profile.jpg" alt="Chanel's main profile photo">
+                <img class="img-secondary" src="profile2.png" alt="Chanel's second profile photo">
+            </div>
+        </section>
 
-        <p class="bio">
-          I design accessible, user-centered digital experiences that are inclusive, intuitive, and improve how people interact with technology.
-        </p>
+        <section class="skills">
+            <h3>Skills</h3>
+            <div class="skill-tags">
+                <span>Accessibility</span>
+                <span>Figma</span>
+                <span>HTML/CSS</span>
+                <span>Prototyping</span>
+                <span>UX Research</span>
+                <span>Wireframing</span>
+            </div>
+        </section>
 
-        <a href="#portfolio" class="btn">View Portfolio</a>
-      </div>
+        <section class="portfolio" id="portfolio">
+            <div class="portfolio-rectangle">
+                <div class="portfolio-rectangle">
+    <img src="game-preview.png" alt="Preview of my game">
+</div>
+    
+        </div>
 
-      <div class="hero-images">
-        <img
-          class="img-main"
-          src="profile.jpg"
-          alt="Chanel's main profile photo"
-        >
+            <div class="portfolio-rectangle">
+                <div class="games-card-text">
+                    <h2> Future UX case study</h2>
+                </div>
+            </div>
 
-        <img
-          class="img-secondary"
-          src="profile2.png"
-          alt="Chanel's second profile photo"
-        >
-      </div>
-    </section>
+            
+            <div class="portfolio-rectangle games-card">
+    <div class="games-card-text">
+        <h2>Games & interactive projects</h2>
+        <p>A collection of games, interactive prototypes, and digital experiences.</p>
+    </div>
+</div>
+        </section>
+    </main>
 
-    <section class="skills">
-      <h3>Skills</h3>
-
-      <div class="skill-tags">
-        <span>Accessibility</span>
-        <span>Figma</span>
-        <span>HTML/CSS</span>
-        <span>Prototyping</span>
-        <span>UX Research</span>
-        <span>Wireframing</span>
-      </div>
-    </section>
-
-    <section id="portfolio" class="portfolio">
-      <h2>Projects</h2>
-
-      <div class="project-grid">
-        <article class="project-card">
-          <h3>Waddly</h3>
-          <p>A playful study timer designed to make focused study sessions more fun.</p>
-        </article>
-
-        <article class="project-card">
-          <h3>Berry Catcher</h3>
-          <p>A pastel browser game where players catch falling berries.</p>
-        </article>
-
-        <article class="project-card">
-          <h3>EDI</h3>
-          <p>A project exploring equity, diversity, and inclusion through technology and user-centered design.</p>
-        </article>
-
-        <article class="project-card">
-          <h3>MSU Study Spot Finder</h3>
-          <p>A concept to help students find convenient places to study on campus.</p>
-        </article>
-
-        <article class="project-card">
-          <h3>Fashion & Beauty Robot</h3>
-          <p>A Clueless-inspired interactive robot that recommends outfits and offers personalized fashion, makeup, and skincare suggestions.</p>
-        </article>
-      </div>
-    </section>
-
-  </main>
+    <footer id="contact">
+        <p>© 2026 Chanel Williams</p>
+    </footer>
 </body>
 </html>
