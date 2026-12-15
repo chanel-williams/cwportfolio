@@ -91,4 +91,50 @@ body { padding-bottom: 4rem; }
 @media (min-width: 1200px) {
   h1 { font-size: 5.5rem; }
 }
+[aria-label="Education"] .body { padding: 1.25rem 1.5rem; }
+[aria-label="Education"] h2 { font-size: 1.4rem; margin: 0 0 .5rem; }
+[aria-label="Education"] p { margin: 0 0 1rem; line-height: 1.5; }
 .side .photos { margin-bottom: 2.5rem; }
+.contact-body { text-align: center; padding-top: 4rem; padding-bottom: 4rem; }
+
+.contact-hi {
+  font-family: "Caveat", cursive;
+  font-weight: 600;
+  font-size: 2.1rem;
+  margin: 0;
+}
+
+.email-big {
+  display: inline-block;
+  margin-top: 0.75rem;
+  font-family: "Bagel Fat One", sans-serif;
+  font-size: clamp(1.5rem, 5vw, 3.75rem);
+  line-height: 1.1;
+  color: inherit;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+  background: linear-gradient(transparent 62%, #ff8fc8 62%);
+}
+.email-big:hover { background: linear-gradient(transparent 0%, #ff8fc8 0%); }
+.email-big:focus-visible { outline: 3px solid #1c1033; outline-offset: 4px; }
+
+.contact-intro {
+  font-family: "DM Sans", sans-serif;
+  font-size: 1.25rem;
+  max-width: none;
+  margin: 2rem auto 0;
+  text-align: center;
+}
+
+.contact-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.1rem;
+  max-width: none;
+  margin: 2.5rem auto 0;
+  padding: 0;
+  font-family: "Silkscreen", monospace;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+}
