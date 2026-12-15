@@ -91,3 +91,4 @@ body { padding-bottom: 4rem; }
 @media (min-width: 1200px) {
   h1 { font-size: 5.5rem; }
 }
+.side .photos { margin-bottom: 2.5rem; }
