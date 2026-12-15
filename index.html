@@ -1,76 +1,49 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Chanel Williams – Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chanel Williams | UX Designer</title>
+<meta name="description" content="Portfolio of Chanel Williams, a UX designer.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&amp;family=Caveat:wght@600&amp;family=DM+Sans:wght@400;700&amp;family=Silkscreen&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
 </head>
-<body>
-    <header>
-        <div class="logo">Chanel Williams</div>
-        <nav>
-            <a href="#about">About</a>
-            <a href="#portfolio">Portfolio</a>
-            <a href="#contact">Contact</a>
-        </nav>
-    </header>
-
-    <main>
-        <section class="hero" id="about">
-            <div class="hero-text">
-                <h1>Hi, I'm Chanel.</h1>
-                <p class="role">UX Designer</p>
-                <p class="bio">
-                    I design intuitive, accessible experiences that connect technology with people.
-                </p>
-                <a href="#portfolio" class="btn">View Portfolio</a>
-            </div>
-
-            <div class="hero-images">
-                <img class="img-main" src="profile.jpg" alt="Chanel's main profile photo">
-                <img class="img-secondary" src="profile2.png" alt="Chanel's second profile photo">
-            </div>
-        </section>
-
-        <section class="skills">
-            <h3>Skills</h3>
-            <div class="skill-tags">
-                <span>Accessibility</span>
-                <span>Figma</span>
-                <span>HTML/CSS</span>
-                <span>Prototyping</span>
-                <span>UX Research</span>
-                <span>Wireframing</span>
-            </div>
-        </section>
-
-        <section class="portfolio" id="portfolio">
-            <div class="portfolio-rectangle">
-                <div class="portfolio-rectangle">
-    <img src="game-preview.png" alt="Preview of my game">
+<body class="desk">
+<a class="skip" href="#main">Skip to content</a>
+<nav class="folders" aria-label="Main"><ul><li><a href="work.html">Work</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+<main id="main">
+<div class="hero"><section class="window " aria-label="Welcome">
+<div class="bar"><span aria-hidden="true">WELCOME.TXT</span><button type="button" class="close" aria-label="Close Welcome window" hidden>×</button></div>
+<div class="body">
+<p class="script">hi, i’m</p>
+<h1>Chanel <span>Williams</span></h1>
+<p>I design intuitive, accessible experiences that bring technology and people together.</p>
+<ul class="tags" aria-label="Skills"><li>Accessibility</li><li>Figma</li><li>HTML/CSS</li><li>Prototyping</li><li>UX research</li></ul>
+<a class="button" href="work.html">see my work</a>
 </div>
-    
-        </div>
-
-            <div class="portfolio-rectangle">
-                <div class="games-card-text">
-                    <h2> Future UX case study</h2>
-                </div>
-            </div>
-
-            
-            <div class="portfolio-rectangle games-card">
-    <div class="games-card-text">
-        <h2>Games & interactive projects</h2>
-        <p>A collection of games, interactive prototypes, and digital experiences.</p>
-    </div>
+</section><div class="photos"><section class="window tilt" aria-label="Barcelona photo">
+<div class="bar"><span aria-hidden="true">BARCELONA.JPG</span><button type="button" class="close" aria-label="Close Barcelona photo window" hidden>×</button></div>
+<div class="body">
+<img src="barcelona.jpg" alt="Chanel in front of Barcelona Cathedral" width="170" height="163">
 </div>
-        </section>
-    </main>
-
-    <footer id="contact">
-        <p>© 2026 Chanel Williams</p>
-    </footer>
+</section><section class="window tilt2" aria-label="Beach photo">
+<div class="bar"><span aria-hidden="true">BEACH.JPG</span><button type="button" class="close" aria-label="Close Beach photo window" hidden>×</button></div>
+<div class="body">
+<img src="beach.jpg" alt="Chanel on a beach at night" width="142" height="113">
+</div>
+</section></div></div><section class="window narrow" aria-label="Taco Bell project">
+<div class="bar"><span aria-hidden="true">PROJECTS / 01_TACO_BELL.EXE</span><button type="button" class="close" aria-label="Close Taco Bell project window" hidden>×</button></div>
+<div class="body">
+<h2>01 Taco Bell Mobile Redesign</h2>
+</div>
+</section>
+</main>
+<footer>
+<button type="button" id="restore" hidden>Reopen closed windows</button>
+<p>Taco Bell Redesign is an unofficial student concept. Taco Bell name and logo belong to Taco Bell. Some images are from Unsplash.</p>
+</footer>
+<nav class="taskbar" aria-label="Taskbar"><a href="index.html">Start</a><a href="work.html">Projects</a></nav>
 </body>
 </html>
