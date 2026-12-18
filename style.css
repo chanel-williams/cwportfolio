@@ -160,3 +160,23 @@ img[src="barcelona.jpg"]{object-view-box:inset(38% 27% 0% 11%);object-fit:cover}
 @media (min-width: 1200px) {
   .desk h1 { font-size: 7rem; line-height: 1; }
 }
+
+.cover {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 4 / 3;
+  padding: 1.25rem;
+  background: #eadfff;
+  border: 2px solid #1c1033;
+  box-shadow: 6px 6px 0 #ff9ed0;
+}
+.cover img {
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 100%;
+  object-fit: contain;
+  border: 0;
+  mix-blend-mode: multiply;
+}
