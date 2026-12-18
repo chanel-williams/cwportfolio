@@ -151,4 +151,6 @@ body { padding-bottom: 4rem; }
 .tilt-r{transform:rotate(2deg)}
 .arrow{font:600 2.4rem Caveat,cursive;color:#ff4fa3}
 @media(max-width:520px){.arrow{transform:rotate(90deg)}}
+img[src="barcelona.jpg"]{object-view-box:inset(38% 27% 0% 11%);object-fit:cover}
+
 
