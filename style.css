@@ -155,3 +155,4 @@ body { padding-bottom: 4rem; }
 /* prototype video */
 .vid-wrap{width:min(100%,640px);margin:1.5rem auto;padding:1rem;background:#eadfff;border:2px solid #1c1033;box-shadow:6px 6px 0 #ff9ed0;text-align:center}
 .vid{display:block;width:100%;height:auto;background:#eadfff;mix-blend-mode:multiply}
+img[src="barcelona.jpg"]{object-view-box:inset(38% 27% 0% 11%);object-fit:cover}
