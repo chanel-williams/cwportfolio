@@ -157,3 +157,6 @@ body { padding-bottom: 4rem; }
 .vid{display:block;width:100%;height:auto;background:#eadfff;mix-blend-mode:multiply}
 img[src="barcelona.jpg"]{object-view-box:inset(38% 27% 0% 11%);object-fit:cover}
 .contact-links { flex-wrap: wrap; }
+@media (min-width: 1200px) {
+  .desk h1 { font-size: 7rem; line-height: 1; }
+}
