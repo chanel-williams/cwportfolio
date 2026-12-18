@@ -156,11 +156,9 @@ body { padding-bottom: 4rem; }
 .vid-wrap{width:min(100%,640px);margin:1.5rem auto;padding:1rem;background:#eadfff;border:2px solid #1c1033;box-shadow:6px 6px 0 #ff9ed0;text-align:center}
 .vid{display:block;width:100%;height:auto;background:#eadfff;mix-blend-mode:multiply}
 img[src="barcelona.jpg"]{object-view-box:inset(38% 27% 0% 11%);object-fit:cover}
-.contact-links { flex-wrap: wrap; }
 @media (min-width: 1200px) {
   .desk h1 { font-size: 7rem; line-height: 1; }
 }
-
 .cover {
   display: flex;
   align-items: center;
@@ -180,3 +178,23 @@ img[src="barcelona.jpg"]{object-view-box:inset(38% 27% 0% 11%);object-fit:cover}
   border: 0;
   mix-blend-mode: multiply;
 }
+.steps { padding: 0 .5rem 1rem; }
+.steps .window {
+  padding: 0 1rem 1rem;
+  border: 2px solid #1c1033;
+  border-radius: 0;
+  box-shadow: none;
+  transform: none;
+}
+.steps .window::before {
+  content: "";
+  display: block;
+  height: 1.8rem;
+  margin: 0 -1rem 1rem;
+  background: var(--c);
+}
+.steps li:nth-child(1) { --c: #ffe0f0; }
+.steps li:nth-child(2) { --c: #ffe566; }
+.steps li:nth-child(3) { --c: #c3f5c8; }
+.steps li:nth-child(4) { --c: #c9b6ff; }
+.steps li:nth-child(5) { --c: #8eeaff; }
