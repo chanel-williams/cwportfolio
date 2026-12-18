@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Darshanby Redesign | Chanel Williams</title>
+<meta name="description" content="UX case study for a concept redesign of the Darshanby online clothing store.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&amp;family=Caveat:wght@600&amp;family=DM+Sans:wght@400;700&amp;family=Silkscreen&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">Skip to content</a>
+<header><a class="back" href="work.html">← back to work</a><a class="logo" href="index.html">chanel w.</a><nav aria-label="Main"><ul><li><a href="work.html">Work</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></nav></header>
+<main id="main">
+
+<section class="window" aria-label="Overview">
+<div class="bar"><span aria-hidden="true">01_DARSHANBY_REDESIGN.EXE</span><button type="button" class="close" aria-label="Close Overview window" hidden>×</button></div>
+<div class="body">
+<h1>Darshanby Redesign</h1>
+<p>A concept redesign that makes it easier to browse and find clothing on an online store.</p>
+<dl><div><dt>Role</dt><dd>UX Designer</dd></div><div><dt>Tools</dt><dd>Figma, Lucide, Unsplash</dd></div><div><dt>Type</dt><dd>Concept</dd></div><div><dt>Timeline</dt><dd>3 days</dd></div></dl>
+<h2>The problem</h2>
+<p>Darshanby’s Dresses page lists about 1,960 products but offers only a sort menu. There are no filters, and the main menu has no dropdowns, so shoppers can’t easily find a color, size or season.</p>
+<h2>The goal</h2>
+<p>Make browsing, finding and buying clothing easier through better navigation, filtering and product presentation.</p>
+</div>
+</section>
+
+<section class="window" aria-label="Competitive analysis">
+<div class="bar"><span aria-hidden="true">02_COMPETITIVE_ANALYSIS.EXE</span><button type="button" class="close" aria-label="Close Competitive analysis window" hidden>×</button></div>
+<div class="body">
+<h2>Competitive analysis</h2>
+<h3>The problem</h3>
+<p>Shoppers can’t narrow down the product list or find categories quickly.</p>
+<h3>The goal</h3>
+<p>Make finding the right item faster by adding filters and clearer navigation.</p>
+<h3>Comparison on mobile</h3>
+<div class="scroll" tabindex="0" role="region" aria-label="Competitor comparison table">
+<table>
+<thead><tr><th scope="col">Task</th><th scope="col">Darshanby</th><th scope="col">Edikted</th><th scope="col">PacSun</th></tr></thead>
+<tbody>
+<tr><th scope="row">Menu dropdowns</th><td>No</td><td>Yes</td><td>Yes</td></tr>
+<tr><th scope="row">Filter by color</th><td>No</td><td>Yes</td><td>Yes</td></tr>
+<tr><th scope="row">Filter by size</th><td>No</td><td>Yes</td><td>Yes</td></tr>
+<tr><th scope="row">Filter by season or occasion</th><td>No</td><td>Yes</td><td>Yes</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+
+<section class="window" aria-label="Heuristic evaluation">
+<div class="bar"><span aria-hidden="true">03_HEURISTIC_EVALUATION.EXE</span><button type="button" class="close" aria-label="Close Heuristic evaluation window" hidden>×</button></div>
+<div class="body">
+<h2>Heuristic evaluation</h2>
+<p>I checked the site against Nielsen’s 10 usability heuristics. Three issues stood out.</p>
+<h3>1. Flexibility and efficiency of use</h3>
+<ul>
+<li><strong>What stood out:</strong> the Dresses page has about 1,960 products and no filters.</li>
+<li><strong>Why it matters:</strong> shoppers have to scroll through everything to find a color or size.</li>
+</ul>
+<h3>2. User control and freedom</h3>
+<ul>
+<li><strong>What stood out:</strong> there is no way to narrow the list, and sort is a dropdown that takes extra taps.</li>
+<li><strong>Why it matters:</strong> shoppers can’t easily change or undo their choices.</li>
+</ul>
+<h3>3. Aesthetic and minimalist design</h3>
+<ul>
+<li><strong>What stood out:</strong> when shoppers open Sort, the panel is mostly empty with no products or images in view.</li>
+<li><strong>Why it matters:</strong> shoppers can’t see how a sort choice changes the products, so it is harder to compare items.</li>
+</ul>
+</div>
+</section>
+
+<section class="window" aria-label="Journey map">
+<div class="bar"><span aria-hidden="true">04_USER_JOURNEY_MAP.EXE</span><button type="button" class="close" aria-label="Close Journey map window" hidden>×</button></div>
+<div class="body">
+<h2>User journey map</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="Journey map table">
+<table>
+<caption>Sasha Pears shops for a dress on Darshanby</caption>
+<thead><tr><td></td><th scope="col">Open site</th><th scope="col">Open menu</th><th scope="col">Browse dresses</th><th scope="col">Find a color or size</th><th scope="col">Sort</th></tr></thead>
+<tbody>
+<tr><th scope="row">Actions</th><td>Opens Darshanby</td><td>Opens the menu</td><td>Scrolls through Dresses</td><td>Looks for a color or size</td><td>Opens sort</td></tr>
+<tr><th scope="row">Thoughts</th><td>“Where do I start?”</td><td>“Where are the dress styles?”</td><td>“There are so many.”</td><td>“How do I find a black dress in my size?”</td><td>“What do these options mean?”</td></tr>
+<tr><th scope="row">Pain points</th><td>Little guidance</td><td>No dropdowns</td><td>Very long list</td><td>Can’t find a color easily</td><td>Extra taps to sort</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+
+<section class="window" aria-label="Prototype">
+<div class="bar"><span aria-hidden="true">05_PROTOTYPE.EXE</span><button type="button" class="close" aria-label="Close Prototype window" hidden>×</button></div>
+<div class="body">
+<h2>Prototype</h2>
+<p>I built the screens in Figma around the pain points in the journey map. This video shows how it works.</p>
+<figure class="vid-wrap">
+<video class="vid" controls preload="metadata">
+<source src="darshanby.mp4" type="video/mp4">
+<p>Your browser can’t play this video. The steps are listed below.</p>
+</video>
+<figcaption>Prototype walkthrough.</figcaption>
+</figure>
+<h3>What the video shows</h3>
+<ol>
+<li>Open the menu and expand Dresses.</li>
+<li>Choose a length, or shop by season.</li>
+<li>Open Filter and pick a color, size and season.</li>
+<li>See the active filters on the listing.</li>
+<li>Open Sort and choose an option.</li>
+</ol>
+</div>
+</section>
+
+<section class="window" aria-label="Before and after">
+<div class="bar"><span aria-hidden="true">06_BEFORE_AND_AFTER.EXE</span><button type="button" class="close" aria-label="Close Before and after window" hidden>×</button></div>
+<div class="body ba">
+<h2>Before and after</h2>
+<p>Original screens are from darshanby.com. The redesigned screens are mine.</p>
+
+<h3>Menu</h3>
+<div class="pair">
+<figure class="mini before tilt-l"><div class="minibar"><span>MENU_BEFORE.PNG</span></div><img src="menu-darshanby-2.jpg" alt="Original Darshanby menu with six categories and no dropdowns" loading="lazy"><figcaption>Before: a flat list.</figcaption></figure>
+<span class="arrow" aria-hidden="true">→</span>
+<figure class="mini tilt-r"><div class="minibar"><span>MENU_AFTER.PNG</span></div><img src="menu-redesign-1.jpg" alt="Redesigned menu with a Dresses dropdown and shop by season buttons" loading="lazy"><figcaption>After: dropdowns and shop by season.</figcaption></figure>
+</div>
+
+<h3>Listing</h3>
+<div class="pair">
+<figure class="mini before tilt-l"><div class="minibar"><span>LISTING_BEFORE.PNG</span></div><img src="listing-darshanby-3.jpg" alt="Original Dresses page showing 1961 products and a Sort button" loading="lazy"><figcaption>Before: only Sort.</figcaption></figure>
+<span class="arrow" aria-hidden="true">→</span>
+<figure class="mini tilt-r"><div class="minibar"><span>LISTING_AFTER.PNG</span></div><img src="listing-redesign-2.jpg" alt="Redesigned Dresses page with Filter and Sort buttons and active filter chips" loading="lazy"><figcaption>After: Filter, Sort and chips.</figcaption></figure>
+</div>
+
+<h3>Sort</h3>
+<div class="pair">
+<figure class="mini before tilt-l"><div class="minibar"><span>SORT_BEFORE.PNG</span></div><img src="sort-darshanby-4.jpg" alt="Original sort panel with a Sort by dropdown" loading="lazy"><figcaption>Before: a dropdown.</figcaption></figure>
+<span class="arrow" aria-hidden="true">→</span>
+<figure class="mini tilt-r"><div class="minibar"><span>SORT_AFTER.PNG</span></div><img src="sort-redesign-3.jpg" alt="Redesigned sort panel with a visible list of options" loading="lazy"><figcaption>After: a visible list.</figcaption></figure>
+</div>
+
+<h3>Filter (new)</h3>
+<p>Darshanby had no filter page, so I designed one with color, size, season, price and occasion.</p>
+<div class="pair">
+<figure class="mini tilt-r"><div class="minibar"><span>FILTER_NEW.PNG</span></div><img src="filter-redesign-4.jpg" alt="Redesigned filter panel with color, size, season, price and occasion options" loading="lazy"><figcaption>New: filter panel.</figcaption></figure>
+</div>
+</div>
+</section>
+
+<section class="window" aria-label="Next steps">
+<div class="bar"><span aria-hidden="true">07_NEXT_STEPS.EXE</span><button type="button" class="close" aria-label="Close Next steps window" hidden>×</button></div>
+<div class="body">
+<h2>What I would do next</h2>
+<p>Test the prototype with people who shop for clothing online and see whether they can find a color and size faster. Then check how it works on different phone sizes.</p>
+</div>
+</section>
+
+</main>
+<footer>
+<button type="button" id="restore" hidden>Reopen closed windows</button>
+<p>The Darshanby redesign is an unofficial student concept. The Darshanby name and original screens belong to Darshanby. Icons from Lucide. Photos from Unsplash.</p>
+</footer>
+<nav class="taskbar" aria-label="Taskbar"><a href="index.html">Start</a><a href="work.html">Projects</a></nav>
+</body>
+</html>
