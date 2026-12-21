@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plink Support Chat</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+tailwind.config = { theme: { extend: { colors: {
+  ink: "#1c1033", cream: "#fff8f1", pink: "#ff9ed0",
+  mint: "#b8f0cf", coral: "#ffb4a2", muted: "#5b5075"
+} } } };
+</script>
+<style type="text/tailwindcss">
+body { font-family: Rubik, Verdana, sans-serif; background: #ffe8d9; }
+.them { @apply rounded-3xl rounded-bl-md border-2 border-ink bg-white px-4 py-2; }
+.me { @apply rounded-3xl rounded-br-md border-2 border-ink bg-pink px-4 py-2; }
+.time { @apply mt-1 text-xs text-muted; }
+.row { @apply flex justify-between py-1; }
+.badge { @apply rounded-full border border-ink px-2 text-xs font-bold; }
+.chip { @apply rounded-full border-2 border-ink px-3 py-1 text-sm hover:bg-pink focus:outline-none focus:ring-4 focus:ring-ink; }
+</style>
+</head>
+<body class="min-h-screen text-ink">
+<main class="mx-auto grid max-w-6xl items-center gap-12 px-6 py-12 lg:grid-cols-2">
+
+<section>
+  <h1 class="text-5xl font-bold leading-tight lg:text-7xl">Need help with a bill? Chat with us.</h1>
+  <p class="mt-6 max-w-md text-lg leading-relaxed">Plink helps roommates split bills. If a payment looks wrong, tell us which bill it is and we'll check it for you.</p>
+  <p class="mt-4 inline-block rounded-full border-2 border-ink bg-mint px-4 py-1 font-medium">We usually reply in a few minutes.</p>
+</section>
+
+<section aria-label="Support chat" class="mx-auto w-full max-w-md">
+<div class="overflow-hidden rounded-3xl border-2 border-ink bg-white shadow-[8px_8px_0_#ff6fb5]">
+
+  <header class="flex items-center gap-3 border-b-2 border-ink bg-pink px-5 py-4">
+    <div class="flex h-12 w-12 items-center justify-center rounded-full border-2 border-ink bg-white text-xl font-bold">J</div>
+    <div>
+      <h2 class="text-xl font-bold">Jayla</h2>
+      <p class="flex items-center gap-2 text-sm"><span class="h-2.5 w-2.5 rounded-full border border-ink bg-mint"></span>Online now</p>
+    </div>
+  </header>
+
+  <div class="flex h-[28rem] flex-col gap-3 overflow-y-auto bg-cream px-4 py-5">
+    <p class="self-center rounded-full border border-ink bg-white px-3 py-0.5 text-xs">Today</p>
+
+    <div class="max-w-xs self-start">
+      <p class="them">Hi! This is Jayla from Plink. How can I help?</p>
+      <p class="time pl-2">2:14 PM</p>
+    </div>
+
+    <div class="max-w-xs self-end">
+      <p class="me">My roommate Riley paid their part, but it still says unpaid.</p>
+      <p class="time pr-2 text-right">2:15 PM, seen</p>
+    </div>
+
+    <div class="max-w-xs self-start">
+      <div class="rounded-3xl rounded-bl-md border-2 border-ink bg-white px-4 py-3">
+        <p>Sorry about that! Is this the bill?</p>
+        <div class="mt-3 rounded-2xl border-2 border-dashed border-ink bg-cream p-3 text-sm">
+          <p class="flex justify-between text-base font-bold"><span>October internet</span><span>$62.00</span></p>
+          <p class="mb-2 text-xs text-muted">Split 3 ways</p>
+          <p class="row"><span>You</span><span class="badge bg-mint">Paid</span></p>
+          <p class="row"><span>Sam</span><span class="badge bg-mint">Paid</span></p>
+          <p class="row"><span>Riley</span><span class="badge bg-coral">Unpaid</span></p>
+        </div>
+      </div>
+      <p class="time pl-2">2:15 PM</p>
+    </div>
+
+    <div class="max-w-xs self-end">
+      <p class="me">Yes, that's the one. Riley paid me on Friday.</p>
+      <p class="time pr-2 text-right">2:16 PM, seen</p>
+    </div>
+
+    <div class="max-w-xs self-start">
+      <p class="them">Thanks! I found the problem and fixed it. It should say Paid now.</p>
+      <p class="time pl-2">2:17 PM</p>
+    </div>
+  </div>
+
+  <div class="flex flex-wrap gap-2 border-t-2 border-ink bg-white px-4 pt-3">
+    <button type="button" class="chip">Thank you</button>
+    <button type="button" class="chip">I have another bill</button>
+    <button type="button" class="chip">Talk to someone else</button>
+  </div>
+
+  <form action="#" class="flex items-center gap-2 bg-white p-4">
+    <input type="text" aria-label="Type your message" placeholder="Type a message..." autocomplete="off" class="min-w-0 flex-1 rounded-full border-2 border-ink bg-cream px-5 py-2 text-ink placeholder:text-muted focus:outline-none focus:ring-4 focus:ring-pink">
+    <button type="submit" class="rounded-full border-2 border-ink bg-pink px-5 py-2 font-bold hover:bg-mint focus:outline-none focus:ring-4 focus:ring-ink">Send</button>
+  </form>
+
+</div>
+</section>
+</main>
+</body>
+</html>
