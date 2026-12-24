@@ -1,0 +1,45 @@
+/* CSS-only UX / Games tabs for work.html (no JavaScript) */
+
+.wtabs > input[type="radio"]{position:absolute;opacity:0;pointer-events:none}
+
+.tablist{display:flex;align-items:flex-end;gap:.4rem;border-bottom:2px solid #1c1033;margin-bottom:1.5rem}
+
+.tablist label{
+  display:flex;align-items:center;gap:.6rem;
+  padding:.55rem 1.1rem .4rem;
+  background:#eadfff;
+  border:2px solid #1c1033;border-bottom:0;
+  border-radius:10px 10px 0 0;
+  font:.75rem Silkscreen,monospace;letter-spacing:1px;
+  cursor:pointer;
+}
+.tablist label:hover{background:#ffc4e3}
+
+.count{font:.6rem Silkscreen,monospace;padding:1px .4rem;border:2px solid #1c1033;border-radius:8px;background:#fff}
+
+.panel{display:none}
+#tab-ux:checked ~ .panel-ux,
+#tab-games:checked ~ .panel-games{display:block}
+
+#tab-ux:checked ~ .tablist label[for="tab-ux"],
+#tab-games:checked ~ .tablist label[for="tab-games"]{
+  background:#ff9ed0;
+  padding:.7rem 1.2rem .55rem;
+  margin-bottom:-2px;
+  border-bottom:2px solid #ff9ed0;
+}
+
+#tab-ux:focus-visible ~ .tablist label[for="tab-ux"],
+#tab-games:focus-visible ~ .tablist label[for="tab-games"]{
+  outline:3px solid #1c1033;outline-offset:3px;
+}
+
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1.25rem}
+
+/* game covers: fill the frame */
+.panel-games .cover{padding:0;overflow:hidden}
+.panel-games .cover img{width:100%;height:100%;max-height:none;min-height:0;object-fit:contain}
+
+/* zoom each picture: higher = closer */
+.panel-games .cover img[src="waddly.jpg"]{transform:scale(.90)}
+.panel-games .cover img[src="berry-catcher.jpg"]{transform:scale(.90)}

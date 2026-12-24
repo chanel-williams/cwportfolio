@@ -160,7 +160,7 @@ img[src="barcelona.jpg"]{object-view-box:inset(38% 27% 0% 11%);object-fit:cover}
   .desk h1 { font-size: 7rem; line-height: 1; }
 }
 
-/* project cards: white background (lavender removed) */
+/* project cards: white background */
 .cover {
   display: flex;
   align-items: center;
@@ -199,3 +199,5 @@ img[src="barcelona.jpg"]{object-view-box:inset(38% 27% 0% 11%);object-fit:cover}
 .steps li:nth-child(3) { --c: #c3f5c8; }
 .steps li:nth-child(4) { --c: #c9b6ff; }
 .steps li:nth-child(5) { --c: #8eeaff; }
+
+.pair.wide .mini { width: min(100%, 22rem); }

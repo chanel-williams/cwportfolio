@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&amp;family=Caveat:wght@600&amp;family=DM+Sans:wght@400;700&amp;family=Silkscreen&amp;display=swap">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="work-tabs.css">
 <script src="script.js" defer></script>
 </head>
 <body class="desk">
@@ -17,21 +18,58 @@
 <h1 class="sr">Projects</h1>
 <section class="window" aria-label="PROJECTS.TXT">
 <div class="bar"><span aria-hidden="true">PROJECTS.TXT</span><button type="button" class="close" aria-label="Close Projects window" hidden>×</button></div>
-<div class="body">
+<div class="body wtabs">
+
+<input type="radio" name="work-tab" id="tab-ux" checked>
+<input type="radio" name="work-tab" id="tab-games">
+
+<div class="tablist">
+<label for="tab-ux">UX <span class="count">02</span></label>
+<label for="tab-games">Games <span class="count">02</span></label>
+</div>
+
+<div class="panel panel-ux">
+<h2 class="sr">UX projects</h2>
 <div class="grid">
 <article>
 <div class="cover"><img src="darshanby-1.jpg" alt="Darshanby redesign screens showing the new menu, listing and filter"></div>
-<h2 class="num">01</h2>
+<h3 class="num">01</h3>
 <p>A redesign of the Darshanby shopping experience.</p>
 <a class="script open" href="darshanby.html">open<span class="sr"> Darshanby case study</span> →</a>
 </article>
 <article>
 <div class="cover"><img src="plink2.jpg" alt="Plink support chat page" width="1350" height="558"></div>
-<h2 class="num">02</h2>
+<h3 class="num">02</h3>
 <p>A customer support chat experience designed to make getting help easier.</p>
 <a class="script open" href="plink.html">open<span class="sr"> Plink case study</span> →</a>
 </article>
 </div>
+</div>
+
+<div class="panel panel-games">
+<h2 class="sr">Games</h2>
+<div class="grid">
+<article>
+<div class="cover"><img src="waddly.jpg" alt="Waddly focus timer with a pixel duck"></div>
+<h3 class="num">01</h3>
+<p>A cozy study timer featuring a little duck companion.</p>
+<div class="actions">
+<a class="script open" href="waddly.html">open<span class="sr"> Waddly case study</span> →</a>
+<a class="script open" href="https://chanel-williams.github.io/waddly/" target="_blank" rel="noopener">play<span class="sr"> Waddly (opens in a new tab)</span></a>
+</div>
+</article>
+<article>
+<div class="cover"><img src="berry-catcher.jpg" alt="Berry Catcher pixel game screen"></div>
+<h3 class="num">02</h3>
+<p>A pixel-art game where players catch falling berries.</p>
+<div class="actions">
+<a class="script open" href="berry-catcher.html">open<span class="sr"> Berry Catcher case study</span> →</a>
+<a class="script open" href="https://chanel-williams.github.io/berry-catcher/" target="_blank" rel="noopener">play<span class="sr"> Berry Catcher (opens in a new tab)</span></a>
+</div>
+</article>
+</div>
+</div>
+
 </div>
 </section>
 </main>
