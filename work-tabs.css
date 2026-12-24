@@ -43,3 +43,16 @@
 /* zoom each picture: higher = closer */
 .panel-games .cover img[src="waddly.jpg"]{transform:scale(.90)}
 .panel-games .cover img[src="berry-catcher.jpg"]{transform:scale(.90)}
+.home-link {
+  margin: 0 0 1rem;
+}
+
+.home-link a {
+  font: .75rem Silkscreen, monospace;
+  text-decoration: underline;
+  color: #1c1033;
+}
+
+.home-link a:hover {
+  color: #ff4fa3;
+}
