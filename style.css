@@ -169,7 +169,7 @@ img[src="barcelona.jpg"]{object-view-box:inset(38% 27% 0% 11%);object-fit:cover}
   padding: 1.25rem;
   background: #fff;
   border: 2px solid #1c1033;
-  box-shadow: 6px 6px 0 #ff9ed0;
+  box-shadow: 4px 4px 0 #ff9ed0;
 }
 .cover img {
   width: auto;
